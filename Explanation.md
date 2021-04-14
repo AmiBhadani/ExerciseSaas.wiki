@@ -1,8 +1,8 @@
 Explanation of application that is how code is working and how to deploy to google app engine.
 
 * ### About java code
-I have created servlet that call on post method when user click on start upload.
-Below is the code of doPost method of servlet. It perform the task to select file(image) from machine and give it to google vision API to detect label related to that image with percentage. I have displayed that labels and percentage to JSP page using servlet's request object. 
+We have created servlet that call on post method when user click on start upload.
+Below is the code of doPost method of servlet. It perform the task to select file(image) from machine and give it to google vision API to detect label related to that image with percentage. We have displayed that labels and percentage to JSP page using servlet's request object. 
 
 ```
 
@@ -150,7 +150,7 @@ public class HelloAppEngine extends HttpServlet {
 ```
 
 * ###  Deploy this application to google app engine by following steps.
-the link that I referred for this application is - https://cloud.google.com/vision/docs/quickstart-client-libraries 
+the link that we referred for this application is - https://cloud.google.com/vision/docs/quickstart-client-libraries 
  1. create project in GAE
 
    ![GAE project](https://github.com/AmiBhadani/ExerciseSaas/blob/main/Screenshots/GAE%20project.png)
