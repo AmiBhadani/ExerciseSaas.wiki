@@ -1,6 +1,6 @@
 Explanation of application that is how code is working and how to deploy to google app engine.
 
-### - About java code
+* ### About java code
 I have created servlet that call on post method when user click on start upload.
 Below is the code of doPost method of servlet. It perform the task to select file(image) from machine and give it to google vision API to detect label related to that image with percentage. I have displayed that labels and percentage to JSP page using servlet's request object. 
 
