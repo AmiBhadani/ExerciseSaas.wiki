@@ -148,7 +148,8 @@ public class HelloAppEngine extends HttpServlet {
 }
 ```
 
-* Deploy this application to google app engine by following steps
+### * Deploy this application to google app engine by following steps.
+the link that I referred for this application is - https://cloud.google.com/vision/docs/quickstart-client-libraries 
  1. create project in GAE
  2. created app engine application
  3. enable API for google cloud vision API
