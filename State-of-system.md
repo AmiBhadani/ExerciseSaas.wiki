@@ -1,1 +1,1 @@
-### The application is fully working.
+### The application is fully working as expected.
