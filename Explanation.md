@@ -152,4 +152,5 @@ public class HelloAppEngine extends HttpServlet {
  1. create project in GAE
  2. created app engine application
  3. enable API for google cloud vision API
+ 4. create service account and key for application
  4. finally, deployed it to same GAE project
